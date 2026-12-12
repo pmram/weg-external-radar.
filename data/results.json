@@ -1,14 +1,14 @@
 {
   "version": 4,
-  "updated_at": "2026-12-11T00:09:10.083256+00:00",
+  "updated_at": "2026-12-12T00:30:54.584514+00:00",
   "provider": "crt.sh + urlscan.io público + DNS/HTTP (gratuito)",
   "notice": "A lista principal apresenta apenas endereços com resposta HTTP 2xx no momento da consulta. Isso não confirma que tenham aparência oficial nem que sejam fraudulentos. Redirecionamentos e sites inacessíveis ficam separados. Algumas pesquisas de certificados falharam. Nova camada: análise limitada do HTML inicial para referências a motores elétricos. A ausência de termos não prova ausência de conteúdo relevante.",
   "checked_queries": 12,
-  "total_candidates": 395,
+  "total_candidates": 403,
   "checked_count": 140,
   "motor_confirmed_count": 4,
   "motor_weak_count": 0,
-  "motor_other_count": 68,
+  "motor_other_count": 71,
   "results": [
     {
       "domain": "wegmotors.co.za",
@@ -272,7 +272,7 @@
     },
     {
       "domain": "wegservice.com",
-      "url": "https://wegservice.com/",
+      "url": "http://wegservice.com/",
       "title": "wegservice.com",
       "description": "",
       "source": "Histórico",
@@ -286,7 +286,7 @@
       "status": "Requer validação humana",
       "site_status": "Ativo",
       "http_status": 200,
-      "checked_url": "https://wegservice.com/",
+      "checked_url": "http://wegservice.com/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
       "motor_terms": [],
@@ -615,10 +615,10 @@
     {
       "domain": "weg-weiser.ch",
       "url": "https://weg-weiser.ch/",
-      "title": "STARTSEITE - Weg-Weiser",
+      "title": "weg-weiser.ch",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 43,
       "priority": "Baixa",
       "signals": [
@@ -752,10 +752,10 @@
     {
       "domain": "wega-helpdesk.wegasoft.de",
       "url": "https://wega-helpdesk.wegasoft.de/",
-      "title": "WEGA.helpdesk",
+      "title": "wega-helpdesk.wegasoft.de",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -814,6 +814,28 @@
       "motor_status": "Sem referências",
       "motor_terms": [],
       "motor_detail": "Sem referências a motores no HTML inicial analisado"
+    },
+    {
+      "domain": "wega.it",
+      "url": "https://wega.it/",
+      "title": "wega.it",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG",
+        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Ativo",
+      "http_status": 206,
+      "checked_url": "https://wega.it/",
+      "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "HTTP 302"
     },
     {
       "domain": "wega.ru",
@@ -970,9 +992,9 @@
       "motor_detail": "Sem referências a motores no HTML inicial analisado"
     },
     {
-      "domain": "wegamarine.com.br",
-      "url": "https://wegamarine.com.br/",
-      "title": "wegamarine.com.br",
+      "domain": "wegroupticket.com",
+      "url": "https://wegroupticket.com/",
+      "title": "wegroupticket.com",
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
@@ -985,16 +1007,16 @@
       "status": "Requer validação humana",
       "site_status": "Ativo",
       "http_status": 200,
-      "checked_url": "https://wegamarine.com.br/",
+      "checked_url": "https://wegroupticket.com/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
       "motor_terms": [],
       "motor_detail": "Sem referências a motores no HTML inicial analisado"
     },
     {
-      "domain": "wegamblewebetwewin.com",
-      "url": "https://wegamblewebetwewin.com/",
-      "title": "wegamblewebetwewin.com",
+      "domain": "wegrow.az",
+      "url": "https://wegrow.az/",
+      "title": "wegrow.az",
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
@@ -1007,16 +1029,60 @@
       "status": "Requer validação humana",
       "site_status": "Ativo",
       "http_status": 200,
-      "checked_url": "https://wegamblewebetwewin.com/",
+      "checked_url": "https://wegrow.az/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
       "motor_terms": [],
       "motor_detail": "Sem referências a motores no HTML inicial analisado"
     },
     {
-      "domain": "wegamexiazai.org.cn",
-      "url": "https://wegamexiazai.org.cn/",
-      "title": "wegamexiazai.org.cn",
+      "domain": "wegrow.com.ar",
+      "url": "https://wegrow.com.ar/",
+      "title": "wegrow.com.ar",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG",
+        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Ativo",
+      "http_status": 200,
+      "checked_url": "https://wegrow.com.ar/",
+      "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
+      "motor_status": "Sem referências",
+      "motor_terms": [],
+      "motor_detail": "Sem referências a motores no HTML inicial analisado"
+    },
+    {
+      "domain": "wegrow.farmcreditfl.com",
+      "url": "https://wegrow.farmcreditfl.com/",
+      "title": "wegrow.farmcreditfl.com",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG",
+        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Ativo",
+      "http_status": 200,
+      "checked_url": "https://wegrow.farmcreditfl.com/",
+      "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
+      "motor_status": "Sem referências",
+      "motor_terms": [],
+      "motor_detail": "Sem referências a motores no HTML inicial analisado"
+    },
+    {
+      "domain": "wegroweast.com",
+      "url": "https://wegroweast.com/",
+      "title": "wegroweast.com",
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
@@ -1029,38 +1095,16 @@
       "status": "Requer validação humana",
       "site_status": "Ativo",
       "http_status": 206,
-      "checked_url": "https://wegamexiazai.org.cn/",
+      "checked_url": "https://wegroweast.com/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
       "motor_terms": [],
       "motor_detail": "Sem referências a motores no HTML inicial analisado"
     },
     {
-      "domain": "wegamexiazaianzh.com.cn",
-      "url": "https://wegamexiazaianzh.com.cn/",
-      "title": "wegamexiazaianzh.com.cn",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG",
-        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Ativo",
-      "http_status": 206,
-      "checked_url": "https://wegamexiazaianzh.com.cn/",
-      "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
-      "motor_status": "Sem referências",
-      "motor_terms": [],
-      "motor_detail": "Sem referências a motores no HTML inicial analisado"
-    },
-    {
-      "domain": "wegameyouxipingtai.asia",
-      "url": "https://wegameyouxipingtai.asia/",
-      "title": "wegameyouxipingtai.asia",
+      "domain": "wegrowhair.com",
+      "url": "https://wegrowhair.com/",
+      "title": "wegrowhair.com",
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
@@ -1073,7 +1117,29 @@
       "status": "Requer validação humana",
       "site_status": "Ativo",
       "http_status": 200,
-      "checked_url": "https://wegameyouxipingtai.asia/",
+      "checked_url": "https://wegrowhair.com/",
+      "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "HTML excede 128 KB"
+    },
+    {
+      "domain": "wegroworganic.co.za",
+      "url": "https://wegroworganic.co.za/",
+      "title": "wegroworganic.co.za",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG",
+        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Ativo",
+      "http_status": 200,
+      "checked_url": "https://wegroworganic.co.za/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
       "motor_terms": [],
@@ -1094,7 +1160,7 @@
       ],
       "status": "Requer validação humana",
       "site_status": "Ativo",
-      "http_status": 202,
+      "http_status": 200,
       "checked_url": "https://wegrowteachers.com/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Sem referências",
@@ -1143,7 +1209,7 @@
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
       "motor_status": "Não verificado",
       "motor_terms": [],
-      "motor_detail": "HTML excede 512 KB"
+      "motor_detail": "Erro de inspeção: TimeoutError"
     },
     {
       "domain": "wegschuld.blogspot.com",
@@ -1339,17 +1405,17 @@
       "http_status": 200,
       "checked_url": "https://wegujaratinet.blogspot.com/",
       "check_detail": "Resposta HTTP bem-sucedida; conteúdo e identidade não verificados",
-      "motor_status": "Não verificado",
+      "motor_status": "Sem referências",
       "motor_terms": [],
-      "motor_detail": "HTTP 302"
+      "motor_detail": "Sem referências a motores no HTML inicial analisado"
     },
     {
       "domain": "wegusa.cn",
       "url": "https://wegusa.cn/",
       "title": "wegusa.cn",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -1659,8 +1725,8 @@
       "url": "https://weg02cxtywby.s3-ap-south-1.amazonaws.com/",
       "title": "weg02cxtywby.s3-ap-south-1.amazonaws.com",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 43,
       "priority": "Baixa",
       "signals": [
@@ -1768,6 +1834,29 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "weg.looye.eu",
+      "url": "https://weg.looye.eu/",
+      "title": "weg.looye.eu",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
+      "score": 60,
+      "priority": "Média",
+      "signals": [
+        "A marca WEG aparece como componente autónoma do domínio",
+        "A marca WEG aparece no título ou resumo",
+        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Inacessível",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "https HTTP 404; http: TimeoutError",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wegafur1.cn",
       "url": "https://wegafur1.cn/",
       "title": "wegafur1.cn",
@@ -1793,73 +1882,6 @@
       "domain": "wegainvest.org",
       "url": "https://wegainvest.org/",
       "title": "wegainvest.org",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG",
-        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Inacessível",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "DNS sem endereços públicos resolúveis",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegame.com.cn.api.igame.plus",
-      "url": "https://wegame.com.cn.api.igame.plus/",
-      "title": "wegame.com.cn.api.igame.plus",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG",
-        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Inacessível",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "DNS sem endereços públicos resolúveis",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegame.com.cn.igame.plus",
-      "url": "https://wegame.com.cn.igame.plus/",
-      "title": "Login - RustDesk API Admin",
-      "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
-      "score": 53,
-      "priority": "Média",
-      "signals": [
-        "O nome do domínio começa por WEG",
-        "O resumo menciona autenticação, conta ou portal",
-        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Inacessível",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "DNS sem endereços públicos resolúveis",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegame.com.cn.sub.igame.plus",
-      "url": "https://wegame.com.cn.sub.igame.plus/",
-      "title": "wegame.com.cn.sub.igame.plus",
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
@@ -2319,6 +2341,174 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "wegamarine.com.br",
+      "url": "https://wegamarine.com.br/",
+      "title": "wegamarine.com.br",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegamblewebetwewin.com",
+      "url": "https://wegamblewebetwewin.com/",
+      "title": "wegamblewebetwewin.com",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegame.com.cn.api.igame.plus",
+      "url": "https://wegame.com.cn.api.igame.plus/",
+      "title": "wegame.com.cn.api.igame.plus",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegame.com.cn.igame.plus",
+      "url": "https://wegame.com.cn.igame.plus/",
+      "title": "wegame.com.cn.igame.plus",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegame.com.cn.sub.igame.plus",
+      "url": "https://wegame.com.cn.sub.igame.plus/",
+      "title": "wegame.com.cn.sub.igame.plus",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegamexiazai.org.cn",
+      "url": "https://wegamexiazai.org.cn/",
+      "title": "wegamexiazai.org.cn",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegamexiazaianzh.com.cn",
+      "url": "https://wegamexiazaianzh.com.cn/",
+      "title": "wegamexiazaianzh.com.cn",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegameyouxipingtai.asia",
+      "url": "https://wegameyouxipingtai.asia/",
+      "title": "wegameyouxipingtai.asia",
+      "description": "",
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wegamify-12391a.webflow.io",
       "url": "https://wegamify-12391a.webflow.io/",
       "title": "wegamify-12391a.webflow.io",
@@ -2493,6 +2683,27 @@
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegax.blogspot.com",
+      "url": "https://wegax.blogspot.com/",
+      "title": "WegaX",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -2928,6 +3139,27 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "wege-sehen.ch",
+      "url": "https://wege-sehen.ch/",
+      "title": "Home - MARCEL WYSS COACHING",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wege-zum-design.i24.cc",
       "url": "https://wege-zum-design.i24.cc/",
       "title": "wege-zum-design.i24.cc",
@@ -3144,6 +3376,27 @@
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegeklaeren.de",
+      "url": "https://wegeklaeren.de/",
+      "title": "Karriere- & Persönlichkeitsentwicklung Cottbus | Wege klären",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -3642,6 +3895,27 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "wegera.hu",
+      "url": "https://wegera.hu/",
+      "title": "Kutyasegélyszolgálat Alapítvány – Kutyasegélyszolgálat Alapítvány Blog",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wegera.skym.pro",
       "url": "https://wegera.skym.pro/",
       "title": "wegera.skym.pro",
@@ -3728,10 +4002,10 @@
     {
       "domain": "wegerup.blogspot.com",
       "url": "https://wegerup.blogspot.com/",
-      "title": "Jill Wegerup",
+      "title": "wegerup.blogspot.com",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -4568,10 +4842,10 @@
     {
       "domain": "weglam.pk",
       "url": "https://weglam.pk/",
-      "title": "Branded Makeup For Women | Browse Imported Cosmetics & Makeup Sets – WeGlam",
+      "title": "weglam.pk",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -4589,10 +4863,10 @@
     {
       "domain": "weglares.pl",
       "url": "https://weglares.pl/",
-      "title": "Visitor anti-robot validation",
+      "title": "weglares.pl",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -4801,8 +5075,8 @@
       "url": "https://weglot.duckdns.org/",
       "title": "weglot.duckdns.org",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -5322,6 +5596,27 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "wegner.es",
+      "url": "https://wegner.es/",
+      "title": "wegner.es",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wego-core-eng.vercel.app",
       "url": "https://wego-core-eng.vercel.app/",
       "title": "wego-core-eng.vercel.app",
@@ -5534,10 +5829,10 @@
     {
       "domain": "wego.golf",
       "url": "https://wego.golf/",
-      "title": "Mobile Golf Simulator Rentals for Events | WeGo Golf",
+      "title": "wego.golf",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -6099,6 +6394,27 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
+      "domain": "wegofizz.es",
+      "url": "https://wegofizz.es/",
+      "title": "WEGOFIZZ Weight Loss Support – web oficial en España",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
       "domain": "wegogmbh.ch",
       "url": "https://wegogmbh.ch/",
       "title": "wegogmbh.ch",
@@ -6273,6 +6589,27 @@
       "description": "",
       "source": "Histórico",
       "query": "Histórico",
+      "score": 38,
+      "priority": "Baixa",
+      "signals": [
+        "O nome do domínio começa por WEG"
+      ],
+      "status": "Requer validação humana",
+      "site_status": "Não verificado",
+      "http_status": null,
+      "checked_url": null,
+      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
+      "motor_status": "Não verificado",
+      "motor_terms": [],
+      "motor_detail": "Site inacessível ou não inspecionado"
+    },
+    {
+      "domain": "wegonownonprofit.com",
+      "url": "https://wegonownonprofit.com/",
+      "title": "wegonownonprofit.com",
+      "description": "",
+      "source": "urlscan.io (public historical scan)",
+      "query": "page.domain.keyword:weg*",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -6941,10 +7278,10 @@
     {
       "domain": "wegotweed.fi",
       "url": "https://wegotweed.fi/",
-      "title": "CBD-Öljyt | Kannabiksen kukinto | Kannabiksen siemenet | We Got Weed",
+      "title": "wegotweed.fi",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -7048,8 +7385,8 @@
       "url": "https://wegovy-estimator.onrender.com/",
       "title": "wegovy-estimator.onrender.com",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -7067,10 +7404,10 @@
     {
       "domain": "wegovy-pap.medicloud.com.tw",
       "url": "https://wegovy-pap.medicloud.com.tw/",
-      "title": "週纖達® (Wegovy®) 補助計畫 | Transformation Journey",
+      "title": "wegovy-pap.medicloud.com.tw",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -7527,163 +7864,17 @@
       "motor_detail": "Site inacessível ou não inspecionado"
     },
     {
-      "domain": "wegroupticket.com",
-      "url": "https://wegroupticket.com/",
-      "title": "wegroupticket.com",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegrow.az",
-      "url": "https://wegrow.az/",
-      "title": "wegrow.az",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegrow.com.ar",
-      "url": "https://wegrow.com.ar/",
-      "title": "wegrow.com.ar",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegrow.farmcreditfl.com",
-      "url": "https://wegrow.farmcreditfl.com/",
-      "title": "wegrow.farmcreditfl.com",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegroweast.com",
-      "url": "https://wegroweast.com/",
-      "title": "wegroweast.com",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegrowhair.com",
-      "url": "https://wegrowhair.com/",
-      "title": "wegrowhair.com",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wegroworganic.co.za",
-      "url": "https://wegroworganic.co.za/",
-      "title": "wegroworganic.co.za",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Não verificado",
-      "http_status": null,
-      "checked_url": null,
-      "check_detail": "Não incluído no lote diário; aguarda próxima verificação",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
       "domain": "weg-2025.trackyourhome.org",
       "url": "https://weg-2025.trackyourhome.org/",
-      "title": "Anmelden",
+      "title": "weg-2025.trackyourhome.org",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
-      "score": 38,
+      "source": "Histórico",
+      "query": "Histórico",
+      "score": 43,
       "priority": "Baixa",
       "signals": [
         "O nome do domínio começa por WEG",
+        "A marca WEG aparece no título ou resumo",
         "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
       ],
       "status": "Requer validação humana",
@@ -7946,28 +8137,6 @@
       "site_status": "Redireciona",
       "http_status": 301,
       "checked_url": "http://wega-products.ch/",
-      "check_detail": "HTTP redireciona; destino não verificado",
-      "motor_status": "Não verificado",
-      "motor_terms": [],
-      "motor_detail": "Site inacessível ou não inspecionado"
-    },
-    {
-      "domain": "wega.it",
-      "url": "https://wega.it/",
-      "title": "wega.it",
-      "description": "",
-      "source": "Histórico",
-      "query": "Histórico",
-      "score": 38,
-      "priority": "Baixa",
-      "signals": [
-        "O nome do domínio começa por WEG",
-        "Disponibilidade avaliada via DNS público e resposta HTTP sem descarregar o conteúdo"
-      ],
-      "status": "Requer validação humana",
-      "site_status": "Redireciona",
-      "http_status": 302,
-      "checked_url": "https://wega.it/",
       "check_detail": "HTTP redireciona; destino não verificado",
       "motor_status": "Não verificado",
       "motor_terms": [],
@@ -8439,10 +8608,10 @@
     {
       "domain": "wegwerf-schluss.courzz.de",
       "url": "https://wegwerf-schluss.courzz.de/",
-      "title": "Nicht gefunden",
+      "title": "wegwerf-schluss.courzz.de",
       "description": "",
-      "source": "urlscan.io (public historical scan)",
-      "query": "page.domain.keyword:weg*",
+      "source": "Histórico",
+      "query": "Histórico",
       "score": 38,
       "priority": "Baixa",
       "signals": [
@@ -8504,14 +8673,12 @@
     }
   ],
   "errors": [
-    "crt.sh (weg-%): HTTPError: HTTP Error 502: Bad Gateway",
+    "crt.sh (weg-%): TimeoutError: The read operation timed out",
     "crt.sh (wegsolut%): HTTPError: HTTP Error 502: Bad Gateway",
     "crt.sh (weg-solut%): HTTPError: HTTP Error 502: Bad Gateway",
     "crt.sh (wegconnect%): HTTPError: HTTP Error 502: Bad Gateway",
     "crt.sh (weg-connect%): HTTPError: HTTP Error 502: Bad Gateway",
-    "crt.sh (wegenergy%): HTTPError: HTTP Error 502: Bad Gateway",
-    "crt.sh (wegportal%): HTTPError: HTTP Error 502: Bad Gateway",
-    "crt.sh (wegservice%): HTTPError: HTTP Error 502: Bad Gateway",
-    "crt.sh (weg-electric%): HTTPError: HTTP Error 502: Bad Gateway"
+    "crt.sh (wegofficial%): HTTPError: HTTP Error 502: Bad Gateway",
+    "crt.sh (wegmotors%): TimeoutError: The read operation timed out"
   ]
 }
